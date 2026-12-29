@@ -1,0 +1,252 @@
+export const foods = [
+
+  // Burgers
+  {
+    id: 1,
+    name: "Classic Burger",
+    description: "Juicy chicken burger with fresh vegetables.",
+    price: 650,
+    category: "Burgers",
+    image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 2,
+    name: "Beef Smash Burger",
+    description: "Smashed beef patty with cheese and house sauce.",
+    price: 850,
+    category: "Burgers",
+    image: "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 3,
+    name: "Double Cheese Burger",
+    description: "Two patties with double melted cheddar.",
+    price: 1050,
+    category: "Burgers",
+    image: "https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 4,
+    name: "Zinger Burger",
+    description: "Crispy spicy chicken fillet with mayo.",
+    price: 700,
+    category: "Burgers",
+    image: "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=600&q=80",
+  },
+
+  // Pizza
+  {
+    id: 5,
+    name: "Pepperoni Pizza",
+    description: "Delicious pizza topped with cheese and pepperoni.",
+    price: 1200,
+    category: "Pizza",
+    image: "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 6,
+    name: "Margherita Pizza",
+    description: "Tomato sauce, mozzarella and fresh basil.",
+    price: 950,
+    category: "Pizza",
+    image: "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 7,
+    name: "Veggie Supreme",
+    description: "Loaded with colorful vegetables and cheese.",
+    price: 1100,
+    category: "Pizza",
+    image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 8,
+    name: "Special Pizza",
+    description: "Chef's special with mixed toppings.",
+    price: 1450,
+    category: "Pizza",
+    image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80",
+  },
+
+  // Fries
+  {
+    id: 9,
+    name: "Loaded Fries",
+    description: "Crispy golden fries with special seasoning.",
+    price: 350,
+    category: "Fries",
+    image: "https://images.unsplash.com/photo-1585109649139-366815a0d713?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 10,
+    name: "Classic Fries",
+    description: "Lightly salted crispy fries.",
+    price: 250,
+    category: "Fries",
+    image: "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 11,
+    name: "Masala Fries",
+    description: "Fries tossed in spicy desi masala.",
+    price: 300,
+    category: "Fries",
+    image: "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=600&q=80",
+  },
+
+  // Chicken
+  {
+    id: 12,
+    name: "Fried Chicken",
+    description: "Crunchy fried chicken pieces.",
+    price: 900,
+    category: "Chicken",
+    image: "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 13,
+    name: "Hot Wings",
+    description: "Spicy wings with a tangy glaze.",
+    price: 650,
+    category: "Chicken",
+    image: "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 14,
+    name: "BBQ Wings",
+    description: "Smoky wings coated in BBQ sauce.",
+    price: 690,
+    category: "Chicken",
+    image: "https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=600&q=80",
+  },
+
+  // Desi
+  {
+    id: 15,
+    name: "Chicken Biryani",
+    description: "Aromatic basmati rice with spiced chicken.",
+    price: 450,
+    category: "Desi",
+    image: "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 16,
+    name: "Special Biryani",
+    description: "Layered dum biryani with raita.",
+    price: 600,
+    category: "Desi",
+    image: "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 17,
+    name: "Chicken Tikka",
+    description: "Charcoal grilled chicken tikka.",
+    price: 550,
+    category: "Desi",
+    image: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 18,
+    name: "Butter Chicken",
+    description: "Tender chicken in a creamy tomato gravy.",
+    price: 1300,
+    category: "Desi",
+    image: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=600&q=80",
+  },
+
+  // Pasta
+  {
+    id: 19,
+    name: "Red Sauce Pasta",
+    description: "Pasta in a rich tomato sauce.",
+    price: 750,
+    category: "Pasta",
+    image: "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 20,
+    name: "Alfredo Pasta",
+    description: "Creamy white sauce pasta.",
+    price: 900,
+    category: "Pasta",
+    image: "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 21,
+    name: "Herb Pasta",
+    description: "Pasta with herbs and olive oil.",
+    price: 800,
+    category: "Pasta",
+    image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=80",
+  },
+
+  // Desserts
+  {
+    id: 22,
+    name: "Chocolate Brownie",
+    description: "Fudgy chocolate brownie.",
+    price: 400,
+    category: "Desserts",
+    image: "https://images.unsplash.com/photo-1624353365286-3f8d62daad51?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 23,
+    name: "Glazed Donuts",
+    description: "Soft donuts with a sweet glaze.",
+    price: 350,
+    category: "Desserts",
+    image: "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 24,
+    name: "Ice Cream",
+    description: "Creamy scoops in assorted flavors.",
+    price: 300,
+    category: "Desserts",
+    image: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 25,
+    name: "Cheesecake",
+    description: "Smooth cheesecake with a biscuit base.",
+    price: 550,
+    category: "Desserts",
+    image: "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=600&q=80",
+  },
+
+  // Drinks
+  {
+    id: 26,
+    name: "Cold Drink",
+    description: "Refreshing chilled drink.",
+    price: 150,
+    category: "Drinks",
+    image: "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 27,
+    name: "Mint Lemonade",
+    description: "Fresh lemon and mint cooler.",
+    price: 280,
+    category: "Drinks",
+    image: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 28,
+    name: "Milkshake",
+    description: "Thick and creamy milkshake.",
+    price: 450,
+    category: "Drinks",
+    image: "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: 29,
+    name: "Iced Coffee",
+    description: "Chilled coffee with milk and ice.",
+    price: 500,
+    category: "Drinks",
+    image: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80",
+  },
+];
+
+export const categories = ["All", ...new Set(foods.map((f) => f.category))];
